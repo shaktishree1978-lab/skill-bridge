@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Freelancers – SkillBridge</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="freelancers">
+<header id="navbar"></header>
+<div class="page-head"><h1>Find Freelancers</h1><p>Search by skill, name or category</p></div>
+<main class="container" style="padding-bottom:50px">
+  <div class="filters">
+    <input id="q" placeholder="🔍 Search name, skill or title...">
+    <select id="cat"></select>
+    <select id="sort"><option value="">Sort by</option><option value="rating">Top Rated</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select>
+  </div>
+  <p class="muted" id="count" style="margin-bottom:16px"></p>
+  <div class="grid grid-3" id="results"></div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
